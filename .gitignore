@@ -1,0 +1,8 @@
+# The plugin's own folder when run by dalibre-plugin, and packages.
+.data/
+*.dalibre-plugin
+node_modules/
+
+# Local environment files can contain credentials.
+.env
+.env.*
